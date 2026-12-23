@@ -1,0 +1,1 @@
+export default async ({ ev, step, o, shot }) => { await step(5); await ev('G.respawn()'); await step(5); console.log(o.l, o.st, await ev(`[...G.L.dyn].map(([d,D])=>d+(D.mesh.visible?'':' hid')+(D.solid?' solid':'')+' '+(D.mesh.position.y-D.ent.p[1]-D.off.y).toFixed(1)).join(' | ')+' lev '+G.levers.map(l=>l.on)+' guns '+G.guns.s.map(x=>+x.have)`)); };

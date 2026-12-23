@@ -1,0 +1,1 @@
+export default async ({ ev, step, shot }) => { await ev(`G.god=true;G.spawn?.('footman')`); for (const h of [0, 1]) { await ev(`G.opt.hi=${!!h}`); await ev(`G.pl.yaw=G.pl.yaw`); await step(2); await shot('hi' + h); } };

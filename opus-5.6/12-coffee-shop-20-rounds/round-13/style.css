@@ -1,0 +1,131 @@
+@font-face { font-family: "Bagel Fat One"; src: url(fonts/bagel-fat-one.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Familjen Grotesk"; src: url(fonts/familjen-grotesk.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+
+/* Joe's own colours: yellow page, red sign, blue ink, green menu. */
+:root {
+  --yellow: #ffc61a; --shade: #f0a800; --red: #d3221b; --blue: #1c2a86; --green: #cfe8a0;
+  --sign: "Bagel Fat One", "Arial Rounded MT Bold", system-ui, sans-serif;
+  --text: "Familjen Grotesk", system-ui, sans-serif;
+  --ground: var(--yellow); --ink: var(--blue); --sign-colour: var(--red); --mug: var(--blue); --mug-in: #101a5c; --rim: #4b5cc4;
+  --edge: clamp(1.1rem, 3vw, 4rem);
+}
+/* After six the counter goes dark and the sign lights up. */
+.closed {
+  --ground: #141b4d; --shade: #0a0f33; --ink: #fff4dc; --sign-colour: var(--yellow);
+  --mug: #3f56d6; --mug-in: #2a3a9c; --rim: #8b9bf5; --green: #b9d98a;
+}
+* { box-sizing: border-box; margin: 0; }
+body {
+  background: var(--ground); color: var(--ink); transition: background 1s, color 1s;
+  font: 500 1.25rem/1.4 var(--text);
+  padding: 1.25rem var(--edge) 1rem;
+}
+.sign {
+  font: 400 min(16.4vw, 38vh)/.95 var(--sign);
+  color: var(--sign-colour); transition: color 1s;
+  text-shadow: .012em .012em 0 var(--shade), .024em .024em 0 var(--shade), .036em .036em 0 var(--shade), .048em .048em 0 var(--shade);
+}
+.facts {
+  display: flex; flex-wrap: wrap; gap: .25rem 2.5rem;
+  margin-top: 1rem; font-style: normal; font-weight: 600; font-size: 1.4rem;
+}
+.now {
+  align-self: center; margin: -.1em 0 -.1em -1.5rem; padding: .28em .8em .3em; border-radius: 99px;
+  background: var(--green); color: var(--blue); font: 400 1.15rem/1.1 var(--sign); white-space: nowrap;
+}
+.now[hidden] { display: none; }
+.closed .now { background: var(--red); color: #fff; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: .18em; }
+main { display: grid; grid-template-columns: 1fr min(27rem, 100%); gap: 2rem; margin-top: 1.5rem; }
+.counter { position: relative; height: calc(100vh - min(16vw, 37vh) - 9rem); min-height: 22rem; }
+.cup { width: 100%; height: 100%; overflow: visible; }
+.thing { position: absolute; left: 0; top: 0; width: 400px; height: 400px; margin: -200px 0 0 -200px; transition: transform .55s cubic-bezier(.3, 1.35, .5, 1); }
+.hint { position: absolute; left: 0; bottom: .25rem; font-weight: 600; font-size: 1.15rem; line-height: 1.25; }
+.hint { transition: opacity .4s; }
+.hint.done { opacity: 0; }
+.liquid { cursor: grab; position: absolute; left: 50%; top: 50%; translate: -50% -50%; border-radius: 50%; touch-action: pan-y; }
+.thing .over { position: absolute; inset: 0; pointer-events: none; }
+/* Set down from above: the item shrinks onto the counter as its shadow closes in. */
+.thing.new .drop { animation: drop .5s cubic-bezier(.3, .1, .3, 1) both; }
+.thing.new .shade { animation: cast .5s cubic-bezier(.3, .1, .3, 1) both; }
+@keyframes drop { 0% { transform: translate(-6%, -14%) scale(1.45); opacity: 0; } 25% { opacity: 1; } 78% { transform: scale(.985); } 100% { transform: none; } }
+@keyframes cast { 0% { transform: translate(90px, 110px); opacity: .4; } 78% { transform: none; opacity: 1; } }
+.thing.gone { transition-timing-function: cubic-bezier(.6, 0, .9, .4); pointer-events: none; }
+.thing svg { width: 100%; height: 100%; overflow: visible; display: block; }
+.shade { fill: var(--shade); }
+.ring { font: 400 33px var(--sign); fill: #fff4dc; animation: turn 5s cubic-bezier(.15, .6, .2, 1) both; }
+@keyframes turn { from { transform: rotate(-150deg); } }
+@media (prefers-reduced-motion: reduce) { .ring { animation: none; } .thing { transition: none; } .thing.new .drop, .thing.new .shade { animation: none; } }
+/* The lime table grew up into a diner's green guest check. */
+.check {
+  --rule: #7fae5b;
+  align-self: start; position: relative; padding: 1.1rem 1.4rem 1.5rem;
+  background: var(--green); color: var(--blue); transform: rotate(1.6deg);
+  box-shadow: 14px 14px 0 var(--shade);
+  border-top: 14px solid var(--red);
+}
+.check-top { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px solid var(--blue); padding-bottom: .5rem; }
+.check h2 { font: 400 2.2rem/1 var(--sign); }
+.check-top b { color: #b51a14; font-weight: 700; letter-spacing: .04em; }
+.check-top p { font-size: 1.05rem; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .7rem 0; border-bottom: 1.5px solid var(--rule); font-weight: 600; text-align: left; font-size: 1.4rem; }
+th { line-height: 1.15; }
+.price { text-align: right; font-variant-numeric: tabular-nums; border-left: 1.5px solid var(--rule); width: 4.9rem; }
+.qty { width: 7.6rem; padding-block: 0; white-space: nowrap; }
+.qty > div { display: grid; grid-template-columns: 2.75rem 1.6rem 2.75rem; align-items: center; justify-content: end; padding-right: .5rem; }
+.qty output { text-align: center; font-variant-numeric: tabular-nums; font-weight: 700; }
+.qty button {
+  height: 2.75rem; padding: 0; border: 0; background: none; color: inherit; cursor: pointer;
+  display: grid; place-items: center;
+}
+.qty button span { width: 2rem; height: 2rem; border-radius: 50%; display: grid; place-items: center; background: var(--blue); color: #fff; }
+.qty button svg { width: 1rem; stroke: currentColor; stroke-width: 3.5; stroke-linecap: round; }
+.qty button:hover span { background: var(--red); }
+.empty .less, .empty output { visibility: hidden; }
+.total { display: flex; justify-content: space-between; align-items: baseline; min-height: 3.2rem; padding-top: .9rem; font-weight: 600; font-size: 1.2rem; }
+.total[hidden] { display: none; }
+.total b { font: 400 2.1rem/1 var(--sign); }
+.call {
+  display: block; margin-top: 1rem; padding: .85rem 1rem; text-align: center;
+  background: var(--blue); color: #fff; font: 400 1.5rem/1.1 var(--sign); text-decoration: none; border-radius: 99px;
+}
+.more-ways { display: flex; justify-content: space-between; margin: .5rem 0 -.6rem; font-weight: 600; font-size: 1.15rem; }
+.more-ways[hidden] { display: none; }
+.more-ways > * { padding: .55rem 0; }
+.more-ways button { border: 0; background: none; font: inherit; color: inherit; text-decoration: underline 2px; text-underline-offset: .18em; cursor: pointer; }
+.call:hover { background: var(--red); }
+
+/* Stacked: phones and upright tablets. */
+@media (max-width: 860px) {
+  main { grid-template-columns: 1fr; gap: 1.25rem; margin-top: 1rem; }
+  .counter { height: clamp(17rem, 44vh, 32rem); min-height: 0; }
+  .check { width: min(100%, 34rem); margin: 0 auto 1.5rem; transform: rotate(.8deg); box-shadow: 9px 9px 0 var(--shade); }
+}
+/* Phones: the sign takes two lines and the full width. */
+@media (max-width: 600px) {
+  body { padding-top: .75rem; }
+  .sign { font-size: 29.5vw; line-height: .84; word-spacing: 100vw; padding: .04em 0; }
+  .facts { display: grid; grid-template-columns: auto auto; justify-content: space-between; gap: 0 1rem; font-size: 1.2rem; margin-top: .75rem; }
+  .facts > * { padding: .45rem 0; }
+  .facts > :nth-child(2), .facts > :last-child { text-align: right; }
+  header { position: relative; }
+  /* a round sticker in the gap beside "Joe's" */
+  .facts > .now {
+    position: absolute; right: -.5rem; top: .1rem; width: 21.5vw; height: 21.5vw; max-width: 6.2rem; max-height: 6.2rem; margin: 0; padding: .3rem;
+    display: grid; place-content: center; text-align: center; white-space: normal; font-size: clamp(.85rem, 4.5vw, 1.25rem); line-height: 1; transform: rotate(9deg);
+  }
+  .facts > .now[hidden] { display: none; }
+  .check { padding-inline: 1.1rem; }
+}
+/* Short and wide: phones on their side. */
+@media (max-height: 560px) and (min-width: 601px) {
+  .sign { font-size: min(16.4vw, 30vh); }
+  .counter { height: 20rem; min-height: 0; }
+}
+@media (max-width: 360px) {
+  th, td { font-size: 1.15rem; }
+  .price { width: 3.9rem; }
+  .qty { width: 6.9rem; }
+  .qty > div { grid-template-columns: 2.75rem 1rem 2.75rem; padding-right: .2rem; }
+}

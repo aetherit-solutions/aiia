@@ -1,0 +1,39 @@
+@font-face { font-family: "Bagel Fat One"; src: url(fonts/bagel-fat-one.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Familjen Grotesk"; src: url(fonts/familjen-grotesk.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+
+/* Joe's own colours: yellow page, red sign, blue ink, green menu. */
+:root {
+  --yellow: #ffc61a; --shade: #f0a800; --red: #d3221b; --blue: #1c2a86; --green: #cfe8a0;
+  --sign: "Bagel Fat One", "Arial Rounded MT Bold", system-ui, sans-serif;
+  --text: "Familjen Grotesk", system-ui, sans-serif;
+  --edge: clamp(1.1rem, 3vw, 4rem);
+}
+* { box-sizing: border-box; margin: 0; }
+body {
+  background: var(--yellow); color: var(--blue);
+  font: 500 1.25rem/1.4 var(--text);
+  padding: 1.5rem var(--edge) 2rem;
+}
+.sign {
+  font: 400 min(16.4vw, 38vh)/.95 var(--sign);
+  color: var(--red);
+  text-shadow: .012em .012em 0 var(--shade), .024em .024em 0 var(--shade), .036em .036em 0 var(--shade), .048em .048em 0 var(--shade);
+}
+.facts {
+  display: flex; flex-wrap: wrap; gap: .25rem 2.5rem;
+  margin-top: 1rem; font-style: normal; font-weight: 600; font-size: 1.4rem;
+}
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: .18em; }
+main { display: grid; grid-template-columns: 1fr min(27rem, 100%); gap: 2rem; margin-top: 1.5rem; }
+.counter { display: grid; place-items: center; }
+.cup { width: 100%; height: min(62vh, 38rem); overflow: visible; }
+.shade { fill: var(--shade); }
+.ring { font: 400 33px var(--sign); fill: #fff4dc; animation: turn 5s cubic-bezier(.15, .6, .2, 1) both; }
+@keyframes turn { from { transform: rotate(-150deg); } }
+@media (prefers-reduced-motion: reduce) { .ring { animation: none; } }
+table { width: 100%; border-collapse: collapse; background: var(--green); align-self: start; }
+caption { text-align: left; font: 400 1.75rem/1 var(--sign); padding-bottom: .75rem; }
+th, td { padding: .8rem 1rem; border-bottom: 2px solid var(--blue); font-weight: 600; text-align: left; font-size: 1.35rem; }
+td { text-align: right; font-variant-numeric: tabular-nums; }
+footer { margin-top: 2.5rem; font-size: 1rem; }
+@media (max-width: 760px) { main { grid-template-columns: 1fr; } .cup { height: auto; } }

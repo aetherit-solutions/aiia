@@ -1,0 +1,2 @@
+import fs from 'fs';
+export default async ({ ev, o }) => { await ev(fs.readFileSync('tests/bot.js', 'utf8')); await ev(`window.B=mkBot({}); G.god=true; ${o.pre ?? ''}; void 0`); let s = []; for (let i = 0; i < +(o.n ?? 80); i++) { const r = JSON.parse(await ev(`B(${o.k ?? 12})`)); s.push(r.p.join(',')); if (o.stop && r.st > +o.stop) break; } console.log(s.join(' | ')); console.log(await ev('G.objective+JSON.stringify(G.mark)')); };

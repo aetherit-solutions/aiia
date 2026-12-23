@@ -1,0 +1,87 @@
+[
+ {
+  "id": "hook",
+  "text": "Dinosaurs had 372 days in a year.",
+  "say": "Dinosaurs had three hundred and seventy-two days in a year.",
+  "gap": 0.25
+ },
+ {
+  "id": "week",
+  "text": "A whole extra week.",
+  "gap": 0.3
+ },
+ {
+  "id": "hook2",
+  "text": "And we know that because of a clam.",
+  "gap": 0.55
+ },
+ {
+  "id": "oman",
+  "text": "It lived 70 million years ago, in a warm shallow sea, in what's now Oman.",
+  "say": "It lived seventy million years ago, in a warm, shallow sea, in what's now Oman.",
+  "gap": 0.4
+ },
+ {
+  "id": "layers",
+  "text": "And every single day, it added one thin layer to its shell.",
+  "gap": 0.55
+ },
+ {
+  "id": "laser",
+  "text": "So scientists cut the fossil open, scanned it with a laser, and counted.",
+  "gap": 0.35
+ },
+ {
+  "id": "count",
+  "text": "One year of growth: 372 layers.",
+  "say": "One year of growth. Three hundred and seventy-two layers.",
+  "gap": 0.75
+ },
+ {
+  "id": "year",
+  "text": "But the year wasn't longer. It's the same trip around the Sun. The days were shorter.",
+  "gap": 0.35
+ },
+ {
+  "id": "clock",
+  "text": "Just 23 and a half hours.",
+  "say": "Just twenty-three and a half hours.",
+  "gap": 0.6
+ },
+ {
+  "id": "spin",
+  "text": "The Earth was spinning faster. And something has been slowing it down.",
+  "gap": 0.4
+ },
+ {
+  "id": "moon",
+  "text": "The Moon.",
+  "gap": 0.55
+ },
+ {
+  "id": "tides",
+  "text": "Its gravity raises the tides, and the tides drag on our spin, like a brake.",
+  "gap": 0.45
+ },
+ {
+  "id": "away",
+  "text": "In return, the Moon gets pushed away, about as fast as your fingernails grow.",
+  "gap": 0.6
+ },
+ {
+  "id": "still",
+  "text": "And it's still happening.",
+  "gap": 0.45
+ },
+ {
+  "id": "end1",
+  "text": "So if you never have enough hours in the day, just wait about 200 million years.",
+  "say": "So if you never have enough hours in the day, just wait about two hundred million years.",
+  "gap": 0.5
+ },
+ {
+  "id": "end2",
+  "text": "You'll get one more.",
+  "gap": 2.2
+ }
+]

@@ -1,0 +1,2 @@
+import { track, sfx, SFX, impulse } from './dsp';
+self.onmessage = (e: any) => { const m = e.data; if (m.k === 'sfx') { for (const n of Object.keys(SFX)) { const b = sfx(n); (self as any).postMessage({ k: 'sfx', n, b }, [b.buffer]); } (self as any).postMessage({ k: 'sfxdone' }); } else if (m.k === 'ir') { const [l, r] = impulse(m.n); (self as any).postMessage({ k: 'ir', n: m.n, l, r }, [l.buffer, r.buffer]); } else { const t = track(m.n); (self as any).postMessage({ k: 'track', n: m.n, ...t }, [...t.calm, ...t.fight].map(x => x.buffer)); } };

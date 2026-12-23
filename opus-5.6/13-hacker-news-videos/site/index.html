@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seconded: the videos Hacker News keeps recommending</title>
+<meta name="description" content="YouTube videos ranked by how many different people linked them in Hacker News comments, with the words they used.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="data/index.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>try{const t=localStorage.getItem('seconded.theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the videos</a>
+<header class="top">
+  <a class="brand" href="./" data-nav>
+    <svg viewBox="0 0 34 26" width="34" height="26" aria-hidden="true"><path d="M7 3.500 6.400 22.600M13.200 3l-.4 20M19.400 3.400l-.3 19.300M25.600 3l.2 20M1.800 19.500 32 6.500"/></svg>
+    <span>Seconded</span>
+  </a>
+  <form class="search" role="search">
+    <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="8.500" cy="8.500" r="5.500"/><path d="m13 13 4.500 4.500"/></svg>
+    <input type="search" name="q" placeholder="Search titles, channels, subjects" aria-label="Search videos" autocomplete="off" spellcheck="false" enterkeyhint="search">
+    <kbd aria-hidden="true">/</kbd>
+  </form>
+  <nav aria-label="Pages">
+    <a href="?page=channels" data-nav>Channels</a>
+    <a href="?page=saved" data-nav>Saved<span id="savedcount"></span></a>
+    <a href="?page=about" data-nav>How it works</a>
+    <button type="button" id="theme" aria-label="Switch between light and dark"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M10 3a7 7 0 0 1 0 14z"/></svg></button>
+  </nav>
+</header>
+<main id="main" tabindex="-1"><p class="loading">Opening the list…</p></main>
+<footer class="foot" id="foot"></footer>
+<div id="live" class="sr" aria-live="polite"></div>
+<noscript><p class="loading">Seconded needs JavaScript to sort and filter the list.</p></noscript>
+</body>
+</html>

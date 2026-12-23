@@ -1,0 +1,2 @@
+import fs from 'fs';
+export default async ({ ev, shot, o }) => { await ev(fs.readFileSync('tests/bot.js', 'utf8')); await ev(`window.B=mkBot({}); G.god=${o.god ? 1 : 0}; window.FX=1; void 0`); let k = 0; for (let t = 0; t < +(o.t ?? 60); t += 1) { const r = JSON.parse(await ev('B(60)')); if (t % (o.k ?? 5) === 0) { console.log(r.t, 'hp', r.hp, 'boss', r.boss, 'k', r.kills, r.foes); if (o.shots) await shot(o.shots + k++); } if (r.mode === 'end') break; } };

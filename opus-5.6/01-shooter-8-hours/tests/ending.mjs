@@ -1,0 +1,2 @@
+import fs from 'fs';
+export default async ({ p, ev, step, shot, o }) => { await ev('window.FX=1;G.god=true;void 0'); await step(300); await ev("G.bossPh=3;G.boss.phase=3;G.boss.doorOn=false;G.boss.core=1;G.boss.dmgCore(9999);void 0"); let k=0; for (let i = 0; i < 40; i++) { await step(60); if (i<6) await shot('e'+k++); const m = await ev('G.mode+" "+G.stage+" "+G.hud.page+" "+G.audio.talking'); if (i%5===0) console.log(i, m); if (m.startsWith('end')) break; } await p.waitForTimeout(1500); await p.screenshot({ path: 'shots/e9.jpg', type: 'jpeg' }); };

@@ -1,0 +1,2 @@
+import fs from 'fs';
+export default async ({ ev, shot }) => { await ev(fs.readFileSync('tests/bot.js', 'utf8')); await ev(`G.god=true;G.diff=1;window.FX=1;window.B=mkBot({});void 0`); let last=''; for (let i=0;i<120;i++){ const r=JSON.parse(await ev('B(300)')); const k=r.st+r.obj+r.foes; if(k!==last||i%10==0) console.log(r.t,r.st,r.obj,r.p,r.foes.slice(0,140),r.mode, await ev(`JSON.stringify([G.targets.map(t=>+t.hp.toFixed(0)),G.guns.c.def.id,G.guns.c.mag,G.guns.c.res])`)); last=k; if(r.mode==='end')break;} await shot('ds'); };

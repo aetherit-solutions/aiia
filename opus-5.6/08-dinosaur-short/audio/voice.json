@@ -1,0 +1,98 @@
+[
+ {
+  "id": "hook",
+  "text": "Dinosaurs had 372 days in a year.",
+  "start": 0,
+  "end": 3.484208333333333
+ },
+ {
+  "id": "week",
+  "text": "A whole extra week.",
+  "start": 3.734208333333333,
+  "end": 5.029208333333333
+ },
+ {
+  "id": "hook2",
+  "text": "And we know that because of a clam.",
+  "start": 5.329208333333333,
+  "end": 7.120875
+ },
+ {
+  "id": "oman",
+  "text": "It lived 70 million years ago, in a warm shallow sea, in what's now Oman.",
+  "start": 7.670875,
+  "end": 12.469291666666667
+ },
+ {
+  "id": "layers",
+  "text": "And every single day, it added one thin layer to its shell.",
+  "start": 12.869291666666665,
+  "end": 16.253124999999997
+ },
+ {
+  "id": "laser",
+  "text": "So scientists cut the fossil open, scanned it with a laser, and counted.",
+  "start": 16.803124999999998,
+  "end": 21.084333333333333
+ },
+ {
+  "id": "count",
+  "text": "One year of growth: 372 layers.",
+  "start": 21.43433333333333,
+  "end": 24.777458333333332
+ },
+ {
+  "id": "year",
+  "text": "But the year wasn't longer. It's the same trip around the Sun. The days were shorter.",
+  "start": 25.527458333333332,
+  "end": 30.24370833333333
+ },
+ {
+  "id": "clock",
+  "text": "Just 23 and a half hours.",
+  "start": 30.593708333333332,
+  "end": 32.34895833333333
+ },
+ {
+  "id": "spin",
+  "text": "The Earth was spinning faster. And something has been slowing it down.",
+  "start": 32.94895833333333,
+  "end": 36.62345833333333
+ },
+ {
+  "id": "moon",
+  "text": "The Moon.",
+  "start": 37.02345833333333,
+  "end": 37.68658333333333
+ },
+ {
+  "id": "tides",
+  "text": "Its gravity raises the tides, and the tides drag on our spin, like a brake.",
+  "start": 38.23658333333333,
+  "end": 42.940625
+ },
+ {
+  "id": "away",
+  "text": "In return, the Moon gets pushed away, about as fast as your fingernails grow.",
+  "start": 43.39062499999999,
+  "end": 48.15291666666666
+ },
+ {
+  "id": "still",
+  "text": "And it's still happening.",
+  "start": 48.75291666666666,
+  "end": 49.95324999999999
+ },
+ {
+  "id": "end1",
+  "text": "So if you never have enough hours in the day, just wait about 200 million years.",
+  "start": 50.40324999999999,
+  "end": 55.21962499999999
+ },
+ {
+  "id": "end2",
+  "text": "You'll get one more.",
+  "start": 55.71962499999999,
+  "end": 56.759499999999996
+ }
+]

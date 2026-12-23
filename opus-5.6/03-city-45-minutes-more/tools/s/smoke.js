@@ -1,0 +1,1 @@
+const W=ms=>new Promise(r=>setTimeout(r,ms)); await p.click('#bnew'); await W(12000); log(await ev(()=>JSON.stringify([AMB.state(),AMB.G.t.toFixed(1),AMB.ms.Q.cur?.title,document.body.className]))); for(let i=0;i<3;i++) await p.keyboard.press('Enter',{delay:300}); await W(3000); await p.keyboard.press('KeyM',{delay:900}); await W(1500); log(await ev(()=>AMB.state()));

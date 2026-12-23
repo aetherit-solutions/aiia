@@ -1,0 +1,3 @@
+import fs from 'fs';
+export default async ({ p, ev, o }) => { await ev(fs.readFileSync('tests/bot.js', 'utf8')); await ev(`G.diff=1; G.input.bot={down:new Set(),hit:new Set()}; G.menuGo('end',${o.a ?? 0}); void 0`); await p.waitForFunction("G.mode==='play'", null, { timeout: 120000 }); await ev(`window.HOLD=1; window.FX=1; G.god=true; window.B=mkBot({}); void 0`);
+  for (let t = 0; t < +(o.t ?? 900); t += 5) { await ev('B(300);G.draw(.016)'); if (t % 60 === 0) console.log(t, await ev(`JSON.stringify([G.wave,G.foes.alive,G.R.r.info.memory,G.R.scene.children.length,G.movers.length,G.timers.length,G.fx.bodies.length,G.picks.length,G.R.shadowCasters.size,Math.round(performance.memory.usedJSHeapSize/1e6)])`)); } };

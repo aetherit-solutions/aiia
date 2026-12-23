@@ -1,0 +1,2 @@
+// frames of the quench and hammer moves
+export default async ({ ev, step, p, o }) => { await ev(`window.FX=1;G.god=true;G.run=null;void 0`); await step(60); let k = 0; for (const a of ['quench', 'hammer', 'pot', 'reload']) { if (a === 'reload') await ev('G.guns.c.mag=3;void 0'); await ev(`G.input.bot.hit.add('${a}');step(1);G.R.fx.fade=1`); for (let i = 0; i < 6; i++) { await step(a === 'reload' ? 12 : 4); await ev('G.draw(.016)'); await p.screenshot({ path: `shots/a_${k++}.jpg`, quality: 85, type: 'jpeg' }); } await step(90); } };

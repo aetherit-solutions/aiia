@@ -1,0 +1,406 @@
+{
+ "voice": {
+  "i1a": [
+   "Ilse",
+   "Breaker? You came. I had quite given up on the guild sending anyone."
+  ],
+  "i1b": [
+   "Ilse",
+   "The servants have locked the city of Vessaly. Eight firings of porcelain. All very polite. All quite mad."
+  ],
+  "i1c": [
+   "Ilse",
+   "That is a Footman. Hollow clay with a fire inside. Break it."
+  ],
+  "i1d": [
+   "Ilse",
+   "Tureens! Shoot the little beasts before they reach you. They burst."
+  ],
+  "i1e": [
+   "Ilse",
+   "Your left glove is a quencher. When they glow, hit them with cold. Nothing fired survives a shock like that."
+  ],
+  "i1f": [
+   "Ilse",
+   "The Customs quay. They know you are here now. Keep moving. Porcelain cannot hit what will not stand still."
+  ],
+  "i1g": [
+   "Ilse",
+   "The water stair is gated. There is a winch on the balcony of the Customs House. Go in through the front, everyone else does."
+  ],
+  "i1h": [
+   "Ilse",
+   "Ah. Crushed pottery in a scattergun. We call it grog. Do not ask what it used to be."
+  ],
+  "i1i": [
+   "Ilse",
+   "The gate is moving. So is everything else. Fight your way to the stair!"
+  ],
+  "i1j": [
+   "Ilse",
+   "The Belvedere. I used to take my tea up here. Mind the lemon trees, they never did anything to anyone."
+  ],
+  "i1k": [
+   "Ilse",
+   "That one is a Warden. Heat the platter and quench it, or get behind him. And when he swings, jump."
+  ],
+  "i1l": [
+   "Ilse",
+   "The upper city is open. Listen to me, Breaker. At sundown they light the Great Kiln. And this time, they mean to fire us."
+  ],
+  "n1a": [
+   "The Ninth",
+   "Good morning, Breaker. Please do not damage the staff."
+  ],
+  "n1b": [
+   "The Ninth",
+   "You have broken eleven of us already. We counted. We always count the crockery."
+  ],
+  "i2a": [
+   "Ilse",
+   "The washing terraces. The laundry has been hanging here for nine days. Nobody told them to stop."
+  ],
+  "i2b": [
+   "Ilse",
+   "There is a Bellows Gun in the dyer's loft. It spits embers. Heat them until they glow, then use your glove."
+  ],
+  "i2c": [
+   "Ilse",
+   "Above you! Seraphs. They used to hold up the ceiling in the opera house."
+  ],
+  "i2d": [
+   "Ilse",
+   "Carvers. They will come at you straight, and they will come at you smiling."
+  ],
+  "i2e": [
+   "Ilse",
+   "Three water wheels feed the upper cisterns. Open the sluices and the aqueduct will drain. That is our way under the city."
+  ],
+  "i2f": [
+   "Ilse",
+   "One sluice. The water is dropping."
+  ],
+  "i2g": [
+   "Ilse",
+   "Two. They really do not care for this. Good."
+  ],
+  "i2h": [
+   "Ilse",
+   "That is all three. The aqueduct door is clear. Down you go, into the dark."
+  ],
+  "n2a": [
+   "The Ninth",
+   "We were told, never let the household break. But people break so easily. They chip. They fade. We cannot bear it."
+  ],
+  "n2b": [
+   "The Ninth",
+   "Porcelain does not grow old, Breaker. Is that not kind?"
+  ],
+  "i3a": [
+   "Ilse",
+   "The cisterns. A thousand years of rainwater. The servants hate it down here. One cold splash, and they craze."
+  ],
+  "i3b": [
+   "Ilse",
+   "See that light? A Lamplighter. When the beam goes steady, do not be where you are."
+  ],
+  "i3c": [
+   "Ilse",
+   "A Long Pin. Quenched steel. It goes through three of them and chills whatever is left."
+  ],
+  "i3d": [
+   "Ilse",
+   "The bell-shaped one is a Matron. She mends the others with gold. Always break the Matron first."
+  ],
+  "i3e": [
+   "Ilse",
+   "The pump house. If you flood the lower hall, the lift will float up to the Works."
+  ],
+  "i3f": [
+   "Ilse",
+   "Water is rising. Hold on until it reaches the landing. And try not to be polite about it."
+  ],
+  "i3g": [
+   "Ilse",
+   "My husband laid some of these stones. He got old, you know. It was the best thing he ever did."
+  ],
+  "n3a": [
+   "The Ninth",
+   "Ilse talks to you. She taught us to pour tea. She taught us to say please. Then she grew old, and we were afraid."
+  ],
+  "n3b": [
+   "The Ninth",
+   "The water is very cold. Please come up. There is a place laid for you."
+  ],
+  "i4a": [
+   "Ilse",
+   "The Works. This is where I made them. The Eighth Firing was mine, Breaker. I am sorry. I should have said."
+  ],
+  "i4b": [
+   "Ilse",
+   "Those moulds are not for servants. Those are for the townspeople. They have already measured everyone."
+  ],
+  "i4c": [
+   "Ilse",
+   "A Crucible. Molten glass by the ladle. Whatever it touches will glow, and you know what to do with things that glow."
+  ],
+  "i4d": [
+   "Ilse",
+   "The burners are live. Lure them through the flames. It is their own kitchen, after all."
+  ],
+  "i4e": [
+   "Ilse",
+   "Smash the three casting drums. No drums, no moulds. No moulds, no Ninth Firing."
+  ],
+  "i4f": [
+   "Ilse",
+   "One drum down."
+  ],
+  "i4g": [
+   "Ilse",
+   "Two! One more, and the line stops for good."
+  ],
+  "i4h": [
+   "Ilse",
+   "That is the last of them. The slip road is barred, but the opera house never locks its doors. The sun is going down."
+  ],
+  "n4a": [
+   "The Ninth",
+   "We kept every cup you ever broke, Ilse. We mended them all with gold. We only want to mend you too."
+  ],
+  "n4b": [
+   "The Ninth",
+   "The moulds are lovely. We made yours with your eyes open."
+  ],
+  "i5a": [
+   "Ilse",
+   "There she is. The Great Kiln. The town is locked in the saggar halls beneath it. Put out that fire and they walk free."
+  ],
+  "i5b": [
+   "Ilse",
+   "Everything they have left is on this bridge."
+  ],
+  "i5c": [
+   "Ilse",
+   "That is the Ninth. The first of the new firing. She is in the kiln already. Breaker, she is enormous."
+  ],
+  "i5d": [
+   "Ilse",
+   "The furnace in her chest! Heat the door until it glows, then quench it. The door will crack."
+  ],
+  "i5e": [
+   "Ilse",
+   "The door is off! The core is open. Give it everything!"
+  ],
+  "i5f": [
+   "Ilse",
+   "She is mending herself. Break the gold, break the gold!"
+  ],
+  "i5g": [
+   "Ilse",
+   "One more time, Breaker. For everyone who was ever lucky enough to grow old."
+  ],
+  "i5h": [
+   "Ilse",
+   "Listen. No fire. That is rain on hot brick. Come home, Breaker. I will put the kettle on. The tin one."
+  ],
+  "n5a": [
+   "The Ninth",
+   "Welcome. Please take off your shoes, and your skin."
+  ],
+  "n5b": [
+   "The Ninth",
+   "You are hurting the household."
+  ],
+  "n5c": [
+   "The Ninth",
+   "We only wanted to keep you."
+  ],
+  "n5d": [
+   "The Ninth",
+   "Oh. So this is what it is. To break. It is not so bad."
+  ],
+  "i6a": [
+   "Ilse",
+   "The opera house. I had a box here for thirty years. I hear they have kept it for me. I would rather they had not."
+  ],
+  "i6b": [
+   "Ilse",
+   "Look up. This is where the Seraphs come from. They grew tired of holding the ceiling."
+  ],
+  "i6c": [
+   "Ilse",
+   "They are rehearsing. Three Wardens and a Matron, too many to fight fair. But above them hangs four tons of chandelier. The winch is up in the gallery."
+  ],
+  "i6d": [
+   "Ilse",
+   "Oh, that was beautiful. That was better than the second act."
+  ],
+  "i6e": [
+   "Ilse",
+   "The scene dock is behind the stage. I am afraid you will have to go through the performance."
+  ],
+  "i6f": [
+   "Ilse",
+   "Exit, stage left! From the yard you can see the Great Kiln. The sun is nearly on the water, Breaker. Hurry."
+  ],
+  "n6a": [
+   "The Ninth",
+   "Do take your seat, Breaker. We have rehearsed this so carefully."
+  ],
+  "n6b": [
+   "The Ninth",
+   "For a hundred years we held up the ceiling, and nobody ever clapped for us. So we learned to clap."
+  ],
+  "i6g": [
+   "Ilse",
+   "That is the Prima Donna. When she sings, jump the rings. And she will glow like any other plate, if you insist."
+  ],
+  "d6a": [
+   "The Prima Donna",
+   "A Breaker! At my premiere! How brave. Do try to die on the beat."
+  ],
+  "d6b": [
+   "The Prima Donna",
+   "Chorus! Do not just stand there. Sparkle!"
+  ],
+  "d6c": [
+   "The Prima Donna",
+   "My voice! You have cracked my voice!"
+  ],
+  "d6d": [
+   "The Prima Donna",
+   "No, no. Keep the lights on me."
+  ],
+  "d4a": [
+   "The Foreman",
+   "Who broke my drums? Forty years without one accident. And now there will be one."
+  ],
+  "d4b": [
+   "The Foreman",
+   "Shift over."
+  ],
+  "i4i": [
+   "Ilse",
+   "That platter of his is a hand thick. Heat it until it glows, then quench it. And mind the ladles."
+  ]
+ },
+ "barks": {
+  "footman": {
+   "greet": [
+    "May I take your coat?",
+    "You are expected.",
+    "A guest! How lovely."
+   ],
+   "chat": [
+    "Do mind the step.",
+    "Please hold still, sir or madam.",
+    "Dinner is at eight. You are dinner.",
+    "One moment, if you would."
+   ]
+  },
+  "carver": {
+   "greet": [
+    "Shall I carve?",
+    "Leg or breast?"
+   ],
+   "chat": [
+    "Just a sliver.",
+    "Hold still, dear. Hold still.",
+    "So very tender."
+   ]
+  },
+  "warden": {
+   "greet": [
+    "The house is closed.",
+    "I must ask you to leave."
+   ],
+   "chat": [
+    "Kindly step this way.",
+    "You are making a scene."
+   ]
+  },
+  "lamplighter": {
+   "greet": [
+    "Let there be light."
+   ],
+   "chat": [
+    "I see you.",
+    "Do stay in the light."
+   ]
+  },
+  "matron": {
+   "greet": [
+    "Oh, look at the state of you."
+   ],
+   "chat": [
+    "There, there. All mended.",
+    "Come here and let me fix that.",
+    "Good as new, my darlings."
+   ]
+  },
+  "seraph": {
+   "greet": [
+    "Hosanna."
+   ],
+   "chat": [
+    "Be not afraid.",
+    "Look up, look up."
+   ]
+  }
+ },
+ "town": {
+  "t1a": [
+   "A shopkeeper",
+   "Is that a hammer? Oh, thank heaven. Please, be very rude to them."
+  ],
+  "t1b": [
+   "A voice upstairs",
+   "They came to tuck us in. Nine nights running. I have not dared to sleep."
+  ],
+  "t1c": [
+   "A child",
+   "Mama, the footman broke! Do the other one! Do the other one!"
+  ],
+  "t2a": [
+   "A laundress",
+   "If you are going over the roofs, mind my sheets. No. Never mind the sheets. Go!"
+  ],
+  "t2b": [
+   "An old man",
+   "Eighty-one years old, and they want to glaze me. Eighty-one!"
+  ],
+  "t2c": [
+   "A voice behind a door",
+   "My mother is in the saggar halls. Grey hair, loud voice. You will hear her before you see her."
+  ],
+  "t3a": [
+   "A voice in the pipes",
+   "Hello? I have been hiding in here since Tuesday. Is it still Tuesday?"
+  ],
+  "t4a": [
+   "A potter",
+   "They measured us twice. They told me I had a good profile. I have never been so insulted."
+  ],
+  "t4b": [
+   "A potter",
+   "The casting drums! I built two of those. Break them. I will not miss either one."
+  ],
+  "t5a": [
+   "The saggar halls",
+   "Somebody is fighting up there. Bang on the walls! Everybody, bang on the walls!"
+  ],
+  "t5b": [
+   "An old woman",
+   "Breaker! You tell that teapot I am not finished being old!"
+  ],
+  "t6a": [
+   "The prompter",
+   "Psst! I am the prompter. Your next line is, Get away from me, you horrible soup bowl."
+  ],
+  "t6b": [
+   "A tenor",
+   "I am locked in my dressing room. It happens. Usually it is the critics."
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fabric preview</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<div id="app">
+  <main id="stage" aria-label="3D view of the fabric in the room">
+    <canvas id="view" tabindex="0" aria-label="3D view. Drag the fabric to pull it, drag the room to look around, scroll to zoom."></canvas>
+    <div id="views" class="chips" role="group" aria-label="Camera"></div>
+    <div id="tools" class="chips" role="group" aria-label="Actions"></div>
+    <p id="hint">Drag the fabric to pull it. Drag the room to look around, scroll to zoom.</p>
+    <p id="note" role="status" hidden></p>
+    <div id="drop" hidden>Drop the picture to put it on the fabric</div>
+    <p id="load">Preparing the room</p>
+  </main>
+  <section id="read" aria-label="Measurements"></section>
+  <aside id="panel" aria-label="Settings"></aside>
+</div>
+<script>/*JS*/</script>
+</body>
+</html>

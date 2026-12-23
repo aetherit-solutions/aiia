@@ -1,0 +1,57 @@
+// Everything that can stand on Joe's counter, drawn from above.
+// Units: one item is drawn round 0,0; `r` is how much room it needs.
+// Light comes from the upper left, so every shadow falls to the lower right.
+const INK = { red: '#d3221b', blue: '#1c2a86', cream: '#fff4dc', dip: '#f3dfb8', cast: '#dcbf8c', white: '#fffdf7' };
+let uid = 0;
+
+const shadow = (r, d) => `<circle class="shade" cx="${d}" cy="${d}" r="${r}"/>`;
+
+// What lies over the liquid: the shadow of the cup's own wall, and a glint.
+const over = r => `<svg class="over" viewBox="-200 -200 400 400" aria-hidden="true"><g transform="scale(${r / 84})">
+    <path fill="#c79a6c" style="mix-blend-mode:multiply" d="M0-84A84 84 0 0 0-84 0A84 84 0 0 0-59.4 59.4A92 92 0 0 1 59.4-59.4A84 84 0 0 0 0-84Z"/>
+    <path fill="#fff" opacity=".6" d="M46 30q12-10 14-26 8 22-6 34-8 6-11 1-1-5 3-9zM30 50q5 0 9-4 0 8-7 10-6 0-2-6z"/></g></svg>`;
+
+const saucer = (r, colour) => {
+  const id = 'ring' + ++uid, mid = r - 39, len = Math.round(2 * Math.PI * mid) - 5;
+  return `<circle fill="${colour}" r="${r}"/>
+    <circle fill="none" stroke="${INK.cream}" stroke-width="5" r="${r - 8}"/>
+    <path id="${id}" fill="none" d="M0-${mid}a${mid} ${mid} 0 1 1-.01 0"/>
+    <g class="ring"><text textLength="${len}" lengthAdjust="spacing"><textPath href="#${id}" textLength="${len}">best coffee in town • come now • open 7am–6pm •&#160;</textPath></text></g>
+    <circle fill="${INK.cream}" r="${r - 53}"/>
+    <circle fill="${INK.dip}" cx="-3" cy="-3" r="${r - 66}"/><circle fill="${INK.cream}" cx="2" cy="2" r="${r - 69}"/>`;
+};
+
+// A cup: outside radius, colours, handle length, and where its shadow lands.
+const cup = (r, o) => {
+  const h = o.handle, w = o.grip || 44, turn = 'transform="rotate(38)"';
+  return `<g ${o.castClass ? 'class="shade"' : `fill="#7d3f00" opacity=".26"`}><circle cx="${o.d}" cy="${o.d}" r="${r}"/><rect x="${r - 32 + o.d}" y="${-w / 2 + 5}" width="${h}" height="${w}" rx="19" ${turn}/></g>
+    <rect x="${r - 32}" y="${-w / 2}" width="${h}" height="${w}" rx="19" fill="${o.body}" ${turn}/>
+    <rect x="${r - 16}" y="${-w / 2 + 13}" width="${h - 30}" height="${w - 26}" rx="${(w - 26) / 2}" ${o.castClass ? 'class="shade"' : `fill="${INK.cast}"`} ${turn}/>
+    <circle fill="${o.body}" r="${r}"/><circle fill="${o.wall}" r="${r - 11}"/>`;
+};
+
+const THINGS = {
+  coffee: { r: 190, label: 'coffee', draw: () => shadow(190, 20) + saucer(190, INK.red) + cup(102, { d: 15, handle: 72, body: INK.white, wall: '#ead2a4' }), pour: [84, 'black', 'black'] },
+  latte: { r: 212, label: 'latte', draw: () => shadow(212, 20) + saucer(212, 'var(--mug)') + cup(128, { d: 14, handle: 68, body: INK.white, wall: '#ead2a4' }), pour: [112, 'milky', 'heart'] },
+  big: { r: 174, label: 'big coffee', draw: () => cup(136, { d: 36, handle: 96, grip: 62, castClass: true, body: 'var(--mug)', wall: 'var(--mug-in)' }) + `<circle r="131" fill="none" stroke="var(--rim)" stroke-width="4"/>`, pour: [120, 'black', 'black'] },
+  muffin: { r: 112, label: 'blueberry muffin', draw: muffin },
+};
+
+function muffin() {
+  // pleated paper case
+  let pleats = '', edge = '';
+  const n = 26;
+  for (let i = 0; i < n * 2; i++) {
+    const a = i * Math.PI / n, r = i % 2 ? 98 : 110;
+    edge += `${i ? 'L' : 'M'}${(Math.cos(a) * r).toFixed(1)} ${(Math.sin(a) * r).toFixed(1)}`;
+    if (!(i % 2)) pleats += `M${(Math.cos(a) * 74).toFixed(1)} ${(Math.sin(a) * 74).toFixed(1)}L${(Math.cos(a) * 106).toFixed(1)} ${(Math.sin(a) * 106).toFixed(1)}`;
+  }
+  const berries = [[-34, -26, 14], [18, -44, 11], [38, -4, 15], [2, 8, 12], [-42, 22, 11], [-8, 48, 14], [34, 42, 10]];
+  return `<path class="shade" transform="translate(24 24)" d="${edge}Z"/>
+    <path fill="${INK.white}" d="${edge}Z"/><path stroke="${INK.cast}" stroke-width="3.5" fill="none" d="${pleats}"/>
+    <path fill="#a85a20" d="M4-82c30-6 52 10 66 30 18 20 16 44 8 64-4 28-24 50-50 60-26 14-54 6-72-6-26-10-38-34-38-58-8-26 4-50 22-66 16-18 40-28 64-24z"/>
+    <path fill="#dc9440" d="M-4-80c28-4 48 8 60 26 16 18 14 38 8 56-6 26-22 42-44 50-24 12-48 6-64-6-22-10-32-30-32-52-6-22 4-44 20-58 14-14 32-20 52-16z"/>
+    <path fill="#f0b765" d="M-14-66c18-6 34 0 42 10-22-2-44 6-58 22-10 12-16 28-14 40-16-18-14-40-2-54 8-10 18-16 32-18z"/>
+    ${berries.map(([x, y, r]) => `<g transform="translate(${x} ${y})"><circle r="${r + 3}" fill="#a85a20"/><circle r="${r}" fill="#26306f"/><circle r="${r * .55}" cx="${-r * .25}" cy="${-r * .25}" fill="#5162b8"/><circle r="${r * .22}" fill="#26306f"/></g>`).join('')}
+    <g fill="#fff4dc"><circle cx="-16" cy="-52" r="3"/><circle cx="-58" cy="0" r="3"/><circle cx="12" cy="-18" r="3"/><circle cx="-20" cy="20" r="3"/><circle cx="52" cy="24" r="3"/><circle cx="18" cy="26" r="2.5"/><circle cx="46" cy="-34" r="3"/></g>`;
+}

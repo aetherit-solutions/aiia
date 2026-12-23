@@ -1,0 +1,5 @@
+import * as esbuild from 'esbuild'; import fs from 'node:fs';
+const dir = new URL('..', import.meta.url).pathname; const b64 = f => fs.readFileSync(dir + 'node_modules/@fontsource/' + f).toString('base64');
+const r = await esbuild.build({ entryPoints: [dir + 'src/main.js'], bundle: true, minify: !process.argv.includes('--dev'), format: 'iife', target: 'es2022', write: false, legalComments: 'eof' });
+let html = fs.readFileSync(dir + 'src/index.html', 'utf8'); const css = `@font-face{font-family:Limelight;src:url(data:font/woff2;base64,${b64('limelight/files/limelight-latin-400-normal.woff2')})}` + [500, 700].map(w => `@font-face{font-family:"Barlow Condensed";font-weight:${w};src:url(data:font/woff2;base64,${b64(`barlow-condensed/files/barlow-condensed-latin-${w}-normal.woff2`)})}`).join('');
+html = html.replace('/*FONTS*/', () => css).replace('/*GAME*/', () => r.outputFiles[0].text.replace(/<\/script/g, '<\\/script')); fs.writeFileSync(dir + 'index.html', html); console.log('index.html', (html.length / 1024 | 0) + ' KB');

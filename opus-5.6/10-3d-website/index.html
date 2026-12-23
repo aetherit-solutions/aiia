@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Northbeam Construction: towers, bridges and public halls</title>
+  <meta name="description" content="Northbeam Construction builds towers, bridges and public halls. Scroll to watch one go up, from the first pile to the last light switch.">
+  <meta name="theme-color" content="#d5dad9">
+  <meta property="og:title" content="Northbeam Construction">
+  <meta property="og:description" content="Follow one red beam to the top of a tower.">
+  <meta property="og:image" content="./stills/5.jpg">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <script type="module" src="/src/main.js"></script>
+  <style>:root { --poster: url('./stills/0.jpg'); }</style>
+</head>
+<body>
+  <a class="skip" href="#contact">Skip to contact</a>
+  <canvas id="stage" aria-hidden="true"></canvas>
+  <div id="veil" aria-hidden="true"></div>
+
+  <header id="bar">
+    <a class="mark" href="#top" aria-label="Northbeam Construction, back to top">
+      <svg viewBox="0 0 20 18" width="20" height="18" aria-hidden="true"><path d="M0 0h20v5h-7v8h7v5H0v-5h7V5H0z" fill="#e8391b"/></svg>
+      <span>Northbeam</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#groundworks">How we build</a>
+      <a href="#projects">Projects</a>
+      <a class="btn small" href="#contact">Start a project</a>
+    </nav>
+  </header>
+
+  <div id="height" aria-hidden="true"><i></i><b>0 m</b></div>
+
+  <main>
+    <section class="ch hero" id="top" data-t="0">
+      <div class="pin">
+        <div class="copy">
+          <h1>Follow this beam to&nbsp;the&nbsp;top.</h1>
+          <div class="aside">
+            <p>Northbeam Construction builds towers, bridges and public halls. Scroll, and we’ll put one up while you watch.</p>
+            <a class="btn" href="#contact">Start a project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ch left" id="groundworks" data-t="1">
+      <div class="pin"><div class="copy">
+        <h2>First, we dig.</h2>
+        <p>Sixty-four piles reach bedrock before anything rises. Our own crews survey, shore and pour, so one team answers for what’s under your building.</p>
+        <p class="scope"><strong>Groundworks</strong> Surveys, shoring, piling, basements</p>
+      </div></div>
+    </section>
+
+    <section class="ch left" id="structure" data-t="2">
+      <div class="pin"><div class="copy">
+        <h2>Then a floor every five days.</h2>
+        <p>Steel arrives cut, drilled and numbered. Every piece has one place to go and one day to get there, and you see the same schedule our crane operator does.</p>
+        <p class="scope"><strong>Structure</strong> Steel frames, concrete cores, heavy lifts</p>
+      </div></div>
+    </section>
+
+    <section class="ch low" id="topping-out" data-t="3">
+      <div class="pin"><div class="copy">
+        <h2>The last beam gets signed.</h2>
+        <p>It’s an old trade custom called topping out. Everyone who worked on the frame writes their name on the final beam. Then the crane takes it up.</p>
+      </div></div>
+    </section>
+
+    <section class="ch right" id="envelope" data-t="4">
+      <div class="pin"><div class="copy">
+        <h2>Now we close it&nbsp;in.</h2>
+        <p><span id="panels">1,560</span> glass panels, each measured against the steel as built. The tower is weathertight before the interior trades set foot in it.</p>
+        <p class="scope"><strong>Envelope</strong> Curtain wall, roofing, stone, timber</p>
+      </div></div>
+    </section>
+
+    <section class="ch left" id="handover" data-t="5">
+      <div class="pin"><div class="copy">
+        <h2>We leave when the lights work.</h2>
+        <p>Every system is tested and every floor walked with you before handover. For two years after that, the site manager who built it still picks up the phone.</p>
+        <p class="scope"><strong>Fit-out and handover</strong> Interiors, services, commissioning, aftercare</p>
+      </div></div>
+    </section>
+
+    <section class="ch left" id="projects" data-t="6">
+      <div class="pin"><div class="copy">
+        <h2>Kestrel Bridge</h2>
+        <p>One leaning pylon, 52 cables and a road deck launched across the river from both banks. Shipping stopped for a single night.</p>
+        <p class="scope"><strong>Bridge</strong> 230 m deck, open to road and cycle traffic</p>
+      </div></div>
+    </section>
+
+    <section class="ch right" id="halden-hall" data-t="7">
+      <div class="pin"><div class="copy">
+        <h2>Halden Hall</h2>
+        <p>A concert hall under a woven timber roof, standing on its own pier. The auditorium floats on rubber bearings, so the quartet never hears the ferries.</p>
+        <p class="scope"><strong>Public hall</strong> 1,100 seats, spruce gridshell</p>
+      </div></div>
+    </section>
+
+    <section class="ch left" id="orrin-park" data-t="8">
+      <div class="pin"><div class="copy">
+        <h2>Orrin Park</h2>
+        <p>Seventy-two steel ribs hold a roof over every seat and leave the grass open to the sky. We built it in two halves around a full season of home games.</p>
+        <p class="scope"><strong>Arena</strong> 24,000 seats, cable-tied roof</p>
+      </div></div>
+    </section>
+
+    <section class="ch last" id="contact" data-t="9">
+      <div class="pin"><div class="copy">
+        <div class="ask">
+          <h2>What should we paint on the next&nbsp;one?</h2>
+          <p>Name your project and watch the beam. Then tell us where it stands and when you’d like to break ground.</p>
+          <address>
+            <a href="mailto:build@northbeam.example">build@northbeam.example</a><br>
+            Yard 3, Eastquay
+          </address>
+        </div>
+        <form id="form" novalidate>
+          <div class="f"><label for="project">Project name</label>
+            <input id="project" name="project" type="text" maxlength="18" autocomplete="off" placeholder="Your project" aria-describedby="project-e"><p class="err" id="project-e"></p></div>
+          <div class="f"><label for="email">Your email</label>
+            <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-e"><p class="err" id="email-e"></p></div>
+          <div class="f wide"><label for="msg">What are you building?</label>
+            <textarea id="msg" name="msg" rows="2"></textarea></div>
+          <div class="wide end"><button class="btn" type="submit">Write the email</button><p id="status" role="status"></p></div>
+        </form>
+      </div></div>
+    </section>
+  </main>
+</body>
+</html>

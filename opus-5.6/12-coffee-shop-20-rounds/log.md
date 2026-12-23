@@ -1,0 +1,22 @@
+# Joe's Coffee: twenty rounds of "make it better"
+
+- **Round 01.** Sound structure under the same shop: real headings, table and address, a page that fits a phone, tappable phone and email, spelling and prices tidied, the scrolling text stopped.
+- **Round 02.** Gave the shop a sign: the name in fat red painted lettering across the whole width, blue ink for facts, both fonts bundled with the page. "Welcome to" and the exclamation marks gave way to size.
+- **Round 03.** Put a coffee on the counter. The page becomes Joe's yellow counter seen from above, and the old scrolling banner now runs round the saucer: it turns once on arrival, then rests.
+- **Round 04.** Turned the lime table into a green diner guest check lying on the counter, with the visitor counter as its number and one clear button to call. The desktop page now fits one screen.
+- **Round 05.** Made it right on a phone: the sign fills the width on two lines, facts sit in thumb-sized pairs, and the cup and the menu share the first screen. Upright tablets and sideways phones got their own fit.
+- **Round 06.** Made the menu do something: tap + and − on the guest check and it adds up the order. Without JavaScript it is still a plain, complete menu.
+- **Round 07.** The order lands on the counter: each + puts a real coffee, big blue mug, latte or blueberry muffin in front of you, and everything shuffles up to make room.
+- **Round 08.** Made the coffee liquid. Move across any cup and it stirs, crema and milk marbling in flat painted tones, and stirring turns the saucer's banner. Each cup sleeps once it is still.
+- **Round 09.** Gave the lattes proper art, a rosetta, a heart and a tulip in turn, and let you tap any cup to drop milk in and stir it through. A two-line hint on the counter says so.
+- **Round 10.** Finished the order: call it in with the list in front of you, or email it to Joe ready written with items, total and space for a name and time. The order is kept through a reload until the day ends.
+- **Round 11.** Answered "are they open?": a sticker says Open now, Closed now, or Closes in 25 min. It follows the visitor's clock.
+- **Round 12.** Gave closing time its own look: from 6pm to 7am the counter goes midnight blue and the sign lights up yellow, so the page tells you before you read it.
+- **Round 13.** Gave things weight: cups are set down from above, slosh when they land or get nudged aside, and slide off the counter when you take them back. The packing also got smarter, so items stand larger.
+- **Round 14.** Swapped the grab cursor for a teaspoon. It rests beside the house coffee, dips into whichever cup you stir, and leans with your hand.
+- **Round 15.** Let the sun move. Every shadow on the page follows the real hour, from long morning shadows to the right, through short ones at midday, to warm light and shadows to the left before closing.
+- **Round 16.** Worked it without a mouse or a screen: clear focus rings, spoken updates ("Latte: 2. Total $7.00"), named table columns, bigger link targets, high-contrast modes. Checked colour contrast at opening, midday, closing and night.
+- **Round 17.** Made it easy to find, share and print: the address opens a map, there is a picture ready for link previews (it needs the final web address), the tab has a cup icon, search engines get the menu as data, and printing gives a clean menu for the wall.
+- **Round 18.** Made it hold up: the liquid runs at the same speed on any screen, draws only at the size shown and shares a time budget on slow machines; broken or blocked storage, no JavaScript and reduced motion all work; the right colour is there from the first frame.
+- **Round 19.** Fitted every window: large screens scale the whole shop up instead of leaving a tiny menu in a corner, short laptops scroll less, phone facts line up. The check got its perforation.
+- **Round 20.** Last look with fresh eyes, small wrongs put right: ordering your first coffee now sets down a new cup instead of silently claiming the one on show, letting go after a stir no longer drops milk in, and + fades at nine of anything.

@@ -1,0 +1,16 @@
+const st=()=>ev(()=>({s:AMB.state(),x:+AMB.pl.x.toFixed(1),z:+AMB.pl.z.toFixed(1),car:!!AMB.pl.car,v:AMB.pl.car?+Math.hypot(AMB.pl.car.vx,AMB.pl.car.vz).toFixed(1):0,t:+AMB.G.t.toFixed(1),q:AMB.G.quality,fps:+(AMB.G.fps||0).toFixed(1),n:AMB.ms.Q.n,lock:!!document.pointerLockElement}));
+const W=ms=>new Promise(r=>setTimeout(r,ms)); const T=async g=>{const t0=await ev(()=>AMB.G.t);await p.waitForFunction(([a,b])=>AMB.G.t>a+b,[t0,g],{timeout:200000,polling:200});}; const L=async n=>log(n,JSON.stringify(await st()));
+await L('title'); await W(3000); await snap('l_title');
+await p.click('#bnew'); await T(1); await L('begun');
+for(let i=0;i<30;i++){await p.keyboard.press('Enter',{delay:400});await W(300);if(await ev(()=>!AMB.pl.frozen&&!AMB.G.cut))break;} await L('dialogue skipped');
+await p.keyboard.down('KeyW'); await T(3); await p.keyboard.up('KeyW'); await L('walked'); await snap('l_walk');
+await p.mouse.move(640,360); await p.mouse.move(760,360,{steps:5}); await W(800); await L('mouse');
+await ev(()=>{const c=AMB.cars.filter(c=>c.mode==='parked').sort((a,b)=>Math.hypot(a.x-AMB.pl.x,a.z-AMB.pl.z)-Math.hypot(b.x-AMB.pl.x,b.z-AMB.pl.z))[0]; window.__c=c; AMB.warp(c.x+Math.cos(c.h)*1.7,c.z-Math.sin(c.h)*1.7,c.h);}); await T(.6);
+await p.keyboard.press('KeyE',{delay:600}); await T(2.5); await L('in car');
+await p.keyboard.down('KeyW'); await T(3); await L('driving'); await p.keyboard.up('KeyW'); await snap('l_drive');
+await p.keyboard.press('KeyQ',{delay:600}); await T(.3); await p.keyboard.press('KeyM',{delay:600}); await p.waitForFunction(()=>AMB.state()==='pause',null,{timeout:20000}); await W(500); await L('map'); await snap('l_map');
+await p.selectOption('#q','medium'); await W(500); await p.mouse.click(800,300); await W(300); await p.click('#bres'); await T(1); await L('medium, resumed'); await snap('l_med');
+await p.keyboard.press('KeyM',{delay:900}); await p.waitForFunction(()=>AMB.state()==='pause',null,{timeout:60000}); await p.selectOption('#q','low'); await p.click('#bres'); await T(1); await L('low'); await snap('l_low');
+await p.keyboard.down('Space'); await T(3); await p.keyboard.up('Space'); await p.keyboard.press('KeyE',{delay:700}); await T(1.5); await L('out');
+await ev(()=>{AMB.ms.Q.n=2;AMB.pl.money=777;AMB.ms.save();}); await p.reload(); await p.waitForFunction('window.READY',null,{timeout:180000}); await W(500);
+log('cont visible', await p.isVisible('#bcont')); await p.click('#bcont'); await W(3000); await L('continued'); log('money',await ev(()=>AMB.pl.money)); await snap('l_cont');

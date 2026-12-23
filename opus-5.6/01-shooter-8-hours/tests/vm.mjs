@@ -1,0 +1,2 @@
+// one weapon close up: --g=index
+export default async ({ ev, step, shot, o }) => { const g = +(o.g ?? 1); await ev(`window.FX=1;G.god=true;G.run=null;for(let i=0;i<5;i++)G.guns.s[i].have=true;G.R.vmCam.near=${o.near ?? .02};G.R.vmCam.updateProjectionMatrix();void 0`); await step(5); await ev(`G.guns.next=-1;G.guns.cur=${g};G.guns.swap=1;void 0`); await step(60); if (o.pre) { await ev(o.pre); await step(+(o.n ?? 1)); } await ev('G.R.fx.fade=1;G.draw(.1)'); await shot(o.name ?? 'vm'); };

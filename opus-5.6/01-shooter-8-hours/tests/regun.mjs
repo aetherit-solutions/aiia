@@ -1,0 +1,2 @@
+// die after taking the mission's gun: it has to be on the floor again
+export default async ({ ev, o }) => { for (const id of [o.gun ?? 'longpin']) { console.log(await ev(`(()=>{const has=()=>G.picks.map(p=>p.t).includes('w_${id}')||G.picks.some(p=>p.t==='${id}');const a=has();G.guns.give('${id}',5);G.pl.inv=0;G.pl.hurt(999);G.respawn();const b=has();return JSON.stringify([a,b,G.guns.s.map(s=>s.have)])})()`)); } };

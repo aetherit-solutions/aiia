@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joe’s Coffee, 12 Main Street</title>
+<meta name="description" content="Best coffee in town. Open 7am to 6pm at 12 Main Street. Call 555-0142.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1 class="sign">Joe’s Coffee</h1>
+  <address class="facts">
+    <span>12 Main Street</span>
+    <span>Open 7am–6pm</span>
+    <a href="tel:5550142">555-0142</a>
+    <a href="mailto:joe@example.com">Email Joe</a>
+  </address>
+</header>
+<main>
+  <div class="counter" id="counter">
+    <!-- Joe's scrolling banner now runs round the saucer. -->
+    <svg class="cup" viewBox="-200 -200 420 420" role="img" aria-label="A cup of coffee seen from above. The saucer reads: best coffee in town, come now, open 7am to 6pm.">
+      <defs>
+        <path id="ring" d="M0-151a151 151 0 1 1-.01 0"/>
+        <clipPath id="liquid"><circle r="84"/></clipPath>
+      </defs>
+      <circle class="shade" cx="20" cy="20" r="190"/>
+      <circle fill="#d3221b" r="190"/>
+      <circle fill="none" stroke="#fff4dc" stroke-width="5" r="182"/>
+      <g class="ring"><text textLength="944" lengthAdjust="spacing"><textPath href="#ring" textLength="944">best coffee in town • come now • open 7am–6pm •&#160;</textPath></text></g>
+      <circle fill="#fff4dc" r="137"/>
+      <circle fill="#f3dfb8" cx="-3" cy="-3" r="124"/>
+      <circle fill="#fff4dc" cx="2" cy="2" r="121"/>
+      <g fill="#7d3f00" opacity=".26"><circle cx="15" cy="15" r="101"/><rect x="70" y="-14" width="70" height="44" rx="19" transform="rotate(38)"/></g>
+      <rect x="70" y="-22" width="72" height="44" rx="19" fill="#fff" transform="rotate(38)"/>
+      <rect x="86" y="-9" width="42" height="18" rx="8" fill="#dcbf8c" transform="rotate(38)"/>
+      <circle fill="#fff" r="102"/>
+      <circle fill="#ead2a4" r="91"/>
+      <g clip-path="url(#liquid)">
+        <circle fill="#b06a32" r="84"/>
+        <circle fill="#4b2415" cx="4" cy="4" r="78"/>
+        <path fill="#2f140b" d="M-90-90H90V-20A84 84 0 0 0-20 90H-90Z" opacity=".55"/>
+        <path fill="#c98a4c" d="M20 38q20-2 27-22 6 22-13 32-9 3-14-10zM-6 56q7 3 12-1-1 9-8 9-6-2-4-8z"/>
+      </g>
+    </svg>
+  </div>
+  <section class="check" aria-labelledby="menu">
+    <div class="check-top">
+      <h2 id="menu">Menu</h2>
+      <p>You are visitor <b>No. 000042</b></p>
+    </div>
+    <table>
+      <tbody>
+        <tr data-item="coffee" data-cents="200"><th scope="row">Coffee</th><td class="price">$2.00</td></tr>
+        <tr data-item="big" data-cents="300"><th scope="row">Big coffee</th><td class="price">$3.00</td></tr>
+        <tr data-item="latte" data-cents="350"><th scope="row">Latte</th><td class="price">$3.50</td></tr>
+        <tr data-item="muffin" data-cents="225"><th scope="row">Blueberry muffin</th><td class="price">$2.25</td></tr>
+      </tbody>
+    </table>
+    <p class="total" id="total" role="status" hidden></p>
+    <a class="call" href="tel:5550142">Call 555-0142</a>
+    <p class="more-ways" id="ways" hidden><a id="mail" href="mailto:joe@example.com">Email this order</a> <button type="button" id="clear">Start over</button></p>
+  </section>
+</main>
+<script src="things.js"></script>
+<script src="liquid.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

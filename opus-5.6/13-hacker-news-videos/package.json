@@ -1,0 +1,14 @@
+{
+  "name": "seconded",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The YouTube videos people recommend most in Hacker News comments",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.mjs",
+    "update": "node scripts/harvest.mjs && node scripts/titles.mjs && node scripts/lost.mjs && node scripts/build.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  }
+}

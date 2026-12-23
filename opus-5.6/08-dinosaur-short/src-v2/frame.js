@@ -1,0 +1,1 @@
+const {draw,W,H}=require('./main');const {createCanvas}=require('@napi-rs/canvas');const f=createCanvas(W,H),c=f.getContext('2d');const n=process.argv.length-2,o=createCanvas(W*n,H),x=o.getContext('2d');process.argv.slice(2).forEach((t,i)=>{draw(c,+t);x.drawImage(f,i*W,0)});require('fs').writeFileSync(__dirname+'/../out/f.png',o.toBuffer('image/png'));

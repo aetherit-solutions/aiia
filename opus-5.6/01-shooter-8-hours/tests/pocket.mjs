@@ -1,0 +1,2 @@
+// can a player standing at --at walk or jump away in each direction?
+export default async ({ ev, o }) => { const [x, y, z] = o.at.split(',').map(Number); console.log(await ev(`(()=>{G.god=true;G.run=null;G.foes.clear();const b=G.input.bot;const o=[];for(let a=0;a<8;a++){G.foes.clear();G.pl.spawn([${x},${z},${-y}],a*Math.PI/4);b.mx=0;b.my=1;for(let i=0;i<150;i++){if(i%50===20)b.hit.add('jump');step(1)}o.push([a*45,...[G.pl.p.x,-G.pl.p.z,G.pl.p.y].map(v=>+v.toFixed(1))])}return JSON.stringify(o)})()`)); };

@@ -1,0 +1,3 @@
+@font-face { font-family: 'Mona Sans Variable'; font-style: normal; font-display: swap; font-weight: 200 900; font-stretch: 75% 125%; src: url('@fontsource-variable/mona-sans/files/mona-sans-latin-wdth-normal.woff2') format('woff2-variations'); }
+@font-face { font-family: 'Reenie Beanie'; font-display: block; src: url('@fontsource/reenie-beanie/files/reenie-beanie-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Nothing You Could Do'; font-display: block; src: url('@fontsource/nothing-you-could-do/files/nothing-you-could-do-latin-400-normal.woff2') format('woff2'); }
