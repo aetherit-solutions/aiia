@@ -2,6 +2,8 @@
 
 We gave Claude Opus 5.6 fourteen jobs and very little help. Here are the exact prompts, the results, and the code it wrote.
 
+**Watch the video:** [I gave Claude Opus 5.6 14 lazy prompts. It did all the work, and it's amazing](https://www.youtube.com/watch?v=MZybQxVL_U4)
+
 <table>
 <tr>
 <td width="50%" valign="top"><a href="01-shooter-8-hours"><img src="01-shooter-8-hours/preview.jpg" alt="The 8-hour shooter"></a><br><b>1. <a href="01-shooter-8-hours">The 8-hour shooter</a></b><br>"The Ninth Firing": 6 missions, 5 guns, 7 kinds of enemies, a final boss and 2 endless arenas.</td>

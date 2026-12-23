@@ -4,7 +4,7 @@ The prompts and code behind our videos. One folder per video.
 
 | Video | What is inside |
 |---|---|
-| [Claude Opus 5.6](opus-5.6) | 14 lazy prompts, 14 results: games, cities, a 3D house, films, websites |
+| [Claude Opus 5.6](opus-5.6) ([watch](https://www.youtube.com/watch?v=MZybQxVL_U4)) | 14 lazy prompts, 14 results: games, cities, a 3D house, films, websites |
 
 ## License
 
